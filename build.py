@@ -70,6 +70,10 @@ def rel(depth, path=""):
     return "../" * depth + path
 
 
+def using_line(depth):
+    return f'<p class="small">Using these lessons? <a href="{rel(depth, "using-it/")}">Tell me</a>, it helps me know which schools are teaching IDEAL Thinkers.</p>'
+
+
 def letters(ideal):
     return ["I", "D", "E", "A", "L"] if ideal.strip() == "All" else [x.strip() for x in ideal.split(",")]
 
@@ -836,6 +840,7 @@ def build_years():
 </div>{bot}</div></section>
 {journey}
 <section class="wrap"><h2>Lessons</h2><div class="grid grid-3">{cards}</div>
+{using_line(d)}
 <p>The words pupils learn in this unit, with their meanings and pictures, are in the <a href="../glossary/#year-{y['n']}">glossary</a>.</p>
 <p class="note">Lesson 6 is the IDEAL Challenge, where pupils pull the unit together to make or decide something. It doubles as the end of unit assessment task: <a href="../assessment/">how assessment works</a>.</p>
 <p><a href="../celebrate/">Celebrate it: passport and certificate</a></p>
@@ -1013,6 +1018,7 @@ def build_lessons():
 <aside class="lesson-side">
 {file_block('slides', l['slides'], 'Slides')}
 {file_block('plan', l['plan'], 'Lesson plan')}
+{using_line(d)}
 </aside>
 </section>
 <div class="wrap">{nav}</div>"""
