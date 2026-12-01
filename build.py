@@ -394,7 +394,7 @@ FAQ = [('What is IDEAL Thinkers?', "A free AI literacy curriculum for primary sc
        ('Is it free?', "Yes, for schools and teachers. I've always shared my resources freely, from my days as the local authority lead teacher for computing to the early years of my blog. I became a teacher because education is a force for good: to help young people, to make a difference and to make my dent in the universe. If what I share helps just one person, that's good enough for me. With IDEAL Thinkers, I hope it helps far more than that. It's licensed under CC BY-NC-SA 4.0, so you can copy and adapt it for your own teaching as long as you credit it and share any adapted versions under the same licence. It cannot be used for commercial purposes."),
        ('Do pupils need devices or their own AI accounts?', "No. Every lesson can be taught without pupil devices, and pupils never need an AI account. Age limits differ between tools and change often: some are for 13 and over with a parent's permission, some are for adults only. Where a demonstration helps, the teacher runs it on a school approved tool, and every demonstration lesson can also be taught without one, using prepared results or an unplugged version."),
        ('How long is each lesson?', "60 minutes, and every lesson plan includes a 45 minute version. The Year 6 IDEAL Challenge runs over two 60 minute sessions. Each year's six lessons are planned as a half-term unit, and the sixth lesson is an IDEAL Challenge that doubles as the end of unit assessment."),
-       ('Does it cover the National Curriculum for computing?', "It teaches the KS1 and KS2 statements on using technology safely, respectfully and responsibly, keeping personal information private, knowing where to go for help and reporting concerns, recognising common uses of information technology beyond school, and being discerning in evaluating digital content, plus selection in programs in Year 5. How feeds choose what we see connects to the KS2 statement on search results, but it does not replace teaching search. The current curriculum does not require AI to be taught; IDEAL Thinkers will be mapped against the revised computing curriculum when the draft is published."),
+       ('Does it cover the National Curriculum for computing?', "It teaches the KS1 and KS2 statements on using technology safely, respectfully and responsibly, keeping personal information private, knowing where to go for help and reporting concerns, recognising common uses of information technology beyond school, and being discerning in evaluating digital content, plus selection in programs in Year 5. How feeds choose what we see connects to the KS2 statement on search results, but it does not replace teaching search. The current curriculum does not require AI to be taught. The draft national curriculum, published for consultation on 30 November 2026, does, from Key Stage 1, and IDEAL Thinkers teaches every AI and digital literacy line in its KS1 and KS2 computing and citizenship content."),
        ('Can I use it with Microsoft 365?', 'Yes. Every slide deck downloads as PowerPoint and every lesson plan as Word, and on Google Workspace you can make your own copy in Google Drive.')]
 
 
@@ -516,8 +516,8 @@ def build_home():
 <p>SEAME, from the Raspberry Pi Computing Education Research Centre, sorts what we teach about AI into four levels: social and ethical, applications, models and engines (how AI works). It is used here as a lens to check coverage. The lessons cover all four, with engines taught through unplugged activities.</p>
 </article>
 <article class="card fw">
-{icon("calendar", "a")}<h3>The new computing curriculum</h3>
-<p>BCS is drafting a revised computing curriculum for first teaching from September 2028, and the Curriculum and Assessment Review recommended that it include AI. It is not yet statutory. IDEAL Thinkers will be mapped against the draft when it is published.</p>
+{icon("calendar", "a")}<h3>The new national curriculum</h3>
+<p>The <a href="https://consult.education.gov.uk/curriculum-strategy/education-for-all-a-national-curriculum/">draft national curriculum</a>, published for consultation on 30 November 2026, brings AI and digital literacy into computing from Key Stage 1, for first teaching from September 2028. IDEAL Thinkers teaches every AI and digital literacy line in its KS1 and KS2 computing and citizenship content: <a href="progression/#alignment">see the alignment</a>. The draft also makes learning how to learn statutory. That is <a href="how-it-works/learning-well/#digital-cognition">digital cognition</a>, and Learning Well is where IDEAL Thinkers teaches it.</p>
 <p><a href="whats-new/">Follow changes on the What's new page</a></p>
 </article>
 <article class="card fw">
@@ -688,9 +688,26 @@ def build_how():
 <section class="wrap">
 <p>It is taught explicitly once in each phase, and a short Learning Well prompt appears in other lessons so it becomes a habit rather than a topic.</p>
 <div class="table-wrap"><table><thead><tr><th scope="col">Phase</th><th scope="col">The habit</th><th scope="col">What pupils can do</th></tr></thead><tbody>{tr}</tbody></table></div>
+<aside class="callout" id="digital-cognition" aria-labelledby="dc-h">
+<h2 id="dc-h">This is digital cognition</h2>
+<div class="grid grid-2">
+<div>
+<h3>What the draft national curriculum says</h3>
+<blockquote><p>"In the AI-age, it is increasingly important to ensure all children and young people understand how we, as humans, learn and the opportunities and risks associated with new technologies."</p></blockquote>
+<p class="note">Curriculum framework, "Setting children up for the future: learning how to learn", in the <a href="https://consult.education.gov.uk/curriculum-strategy/education-for-all-a-national-curriculum/">draft national curriculum</a>, Department for Education, 30 November 2026.</p>
+<p>The draft makes learning how to learn, or metacognition, statutory from Key Stage 1, taught within subjects, and leaves schools to decide where it goes.</p>
+</div>
+<div>
+<h3>What Mark Anderson calls it</h3>
+<blockquote><p>"Digital cognition is metacognition for knowing how to learn and teach with technology."</p></blockquote>
+<p class="note">Mark Anderson FCCT. Digital cognition, and the Primary Digital Cognition Curriculum that IDEAL Thinkers grew from, were set out in <a href="https://ictevangelist.com/books/">The EdTech Playbook</a> before the draft was published.</p>
+<p>It works for both sides: teachers knowing how to teach with technology, and pupils knowing how to learn with it. Learning Well is the pupils' side, taught in Years 2, 3 and 5 and prompted in every other lesson.</p>
+</div>
+</div>
+</aside>
 </section>"""
     page("how-it-works/learning-well/", "Learning Well with AI: Try it first, Hint not answer, Plan use prove | IDEAL Thinkers",
-         "How IDEAL Thinkers teaches pupils to use AI to support their learning, with STAIR in Upper KS2.", body, 2)
+         "How IDEAL Thinkers teaches pupils to use AI to support their learning, with STAIR in Upper KS2. Learning Well is digital cognition: metacognition for learning with technology, now part of the draft national curriculum.", body, 2)
 
 
 # ---------- Map, years, lessons ----------
@@ -1053,7 +1070,7 @@ def build_progression():
 <p><strong><a href="https://iste.org/standards/students">ISTE Standards for Students</a>:</strong> Empowered Learner (Y2 L3, Y3 L4, Y5 L5); Digital Citizen (Y2 L4, Y3 L5, Y5 L3); Knowledge Constructor (Y4 L3, Y6 L1); Computational Thinker (Y5 L1, Y5 L2); Innovative Designer (Y3 L6, Y6 L6).</p>
 <p><strong><a href="https://www.commonsense.org/education/digital-citizenship">Common Sense Education Digital Citizenship Curriculum</a>:</strong> Privacy &amp; Safety (Y2 L4, Y3 L2); Relationships &amp; Communication (Y4 L2); Information &amp; Media Literacy (Y4 L3, Y6 L1); Digital Footprint &amp; Identity (Y3 L1).</p>
 <p><strong>SEAME</strong>, from the Raspberry Pi Computing Education Research Centre, is used as a lens to check coverage. For example: engines, Y4 L1 and Y5 L2; models, Y5 L1 and Y5 L6; applications, Y2 L5 and Y3 L1 to L3; social and ethical, Y4 L2, Y5 L3 and Y6 L1 to L5.</p>
-<p><strong>The new computing curriculum:</strong> BCS is drafting a revised computing curriculum for first teaching from September 2028, and the Curriculum and Assessment Review recommended that it include AI. It is not yet statutory. IDEAL Thinkers will be mapped against the draft when it is published (checked October 2026).</p>
+<p><strong>The <a href="https://consult.education.gov.uk/curriculum-strategy/education-for-all-a-national-curriculum/">draft national curriculum</a> (consultation published 30 November 2026, closing 7 February 2027; first teaching from September 2028):</strong> every KS1 and KS2 line on AI and digital literacy in the draft computing and citizenship programmes of study is taught. For example: computers can copy human behaviour but do not think or feel (Y1 L1); AI sorts using patterns in data (Y1 L2, Y1 L3); share someone's content only with their permission (Y1 L5); when, and when not, to use technology (Y2 L3, Y5 L5); AI can present false information as fact (Y4 L3); misinformation, disinformation and the motives behind misleading content (Y4 L3, Y6 L1); issues in training data, such as bias or missing data (Y2 L2, Y5 L4, Y6 L2); laws that protect content (Y5 L3). Some KS3 lines are already taught in Year 6, such as the environmental cost of AI (Y6 L4) and human accountability for AI decisions (Y6 L5). The draft's new learning how to learn requirement is <a href="../how-it-works/learning-well/#digital-cognition">digital cognition</a>, taught through Learning Well. Programming, spreadsheets and networks stay in computing lessons (checked December 2026).</p>
 <p><strong>Wider curriculum:</strong> RSHE, science, maths, English, geography and careers links are flagged in each lesson plan.</p>
 <h2 id="transition">Moving on to secondary school</h2>
 <p>The <a href="../transition/">Year 7 transition handover</a> sets out, for secondary schools, what pupils can do in each strand by the end of Year 6, the models and words they arrive with, and how KS3 teaching can build on them.</p>

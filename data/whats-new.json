@@ -2,6 +2,41 @@
  "_how": "Changes to IDEAL Thinkers, newest first. Add a new entry at the top: date (YYYY-MM-DD) and any of new, updated, fixed, each a list of {text, link}. link is a site path such as \"glossary/\" (\"\" for the home page). The What's new page and whats-new/feed.xml are built from this file.",
  "entries": [
   {
+   "date": "2026-12-01",
+   "updated": [
+    {
+     "text": "IDEAL Thinkers has been checked against the draft national curriculum published on 30 November 2026. It teaches every AI and digital literacy line in the KS1 and KS2 computing and citizenship content, and the alignment is on the Progression page.",
+     "link": "progression/#alignment"
+    },
+    {
+     "text": "Year 1 Lesson 1, Does it guess?: slide 12 and the plan now say plainly that AI makes guesses but does not think or feel.",
+     "link": "year-1/does-it-guess/"
+    },
+    {
+     "text": "Year 1 Lesson 5, Picture this: the Fair card on slide 12 now says ask before you share it, and the plan matches.",
+     "link": "year-1/picture-this/"
+    },
+    {
+     "text": "Year 4 Lesson 3, Sure isn't right: slide 7 introduces misinformation, wrong information shared by mistake.",
+     "link": "year-4/sure-isnt-right/"
+    },
+    {
+     "text": "Year 6 Lesson 1, Real or generated?: the Ask step on slide 8 now asks why someone made it (to trick, sell or upset), and the slide introduces disinformation, something false shared on purpose to trick people.",
+     "link": "year-6/real-or-generated/"
+    }
+   ],
+   "new": [
+    {
+     "text": "Learning Well now shows how it meets the draft curriculum's new learning how to learn requirement: digital cognition, metacognition for knowing how to learn and teach with technology.",
+     "link": "how-it-works/learning-well/#digital-cognition"
+    },
+    {
+     "text": "Two new glossary words: misinformation (Year 4) and disinformation (Year 6).",
+     "link": "glossary/"
+    }
+   ]
+  },
+  {
    "date": "2026-10-29",
    "fixed": [
     {

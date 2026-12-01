@@ -481,6 +481,15 @@
  },
  {
   "year": 4,
+  "lesson": 3,
+  "code": "Y4L3",
+  "word": "misinformation",
+  "meaning": "Wrong information that is shared by mistake.",
+  "img": [],
+  "alt": ""
+ },
+ {
+  "year": 4,
   "lesson": 4,
   "code": "Y4L4",
   "word": "prompt",
@@ -727,6 +736,15 @@
    "y6l1-deepfake.png"
   ],
   "alt": "two theatre masks"
+ },
+ {
+  "year": 6,
+  "lesson": 1,
+  "code": "Y6L1",
+  "word": "disinformation",
+  "meaning": "Something false shared on purpose to trick people.",
+  "img": [],
+  "alt": ""
  },
  {
   "year": 6,

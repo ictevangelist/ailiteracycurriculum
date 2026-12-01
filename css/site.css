@@ -391,3 +391,7 @@ button.btn{font:inherit;font-weight:600;cursor:pointer}
 .ga-pop .ga-close{font:inherit;font-weight:600;font-size:.9rem;background:none;color:#fff;border:2px solid #fff;border-radius:999px;padding:4px 14px;cursor:pointer}
 .ga-pop :focus-visible,.ga-note :focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media print{.ga-pop,.ga-note{display:none}}
+
+.callout{background:var(--l-t);border:3px solid var(--l);border-radius:var(--r);padding:22px 24px;margin:32px 0}
+.callout h2{margin-top:0}
+.callout blockquote{margin:0 0 10px;padding-left:16px;border-left:4px solid var(--l);font-size:1.1rem;font-style:italic}
